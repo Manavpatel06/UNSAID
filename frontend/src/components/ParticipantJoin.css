@@ -1,0 +1,236 @@
+.participant-join {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+  padding: 2rem;
+}
+
+.participant-container {
+  width: 100%;
+  max-width: 700px;
+}
+
+.btn-back {
+  background-color: transparent;
+  border: 1px solid var(--border-subtle);
+  color: var(--text-primary);
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 1.5rem;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.95rem;
+  transition: all 0.2s;
+}
+
+.btn-back:hover {
+  background-color: rgba(255, 255, 255, 0.05);
+  border-color: rgba(255, 255, 255, 0.15);
+}
+
+.participant-form-box {
+  background-color: var(--bg-card);
+  border: 0.5px solid var(--border-subtle);
+  border-radius: 10px;
+  padding: 2.5rem;
+}
+
+.form-header {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.form-header h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
+.session-name {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+}
+
+.anonymity-note {
+  font-size: 0.9rem;
+  color: rgba(240, 239, 232, 0.6);
+}
+
+.participant-form {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.form-group {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.form-group label {
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.confidence-value {
+  font-size: 0.85rem;
+  color: rgba(240, 239, 232, 0.6);
+  font-weight: 400;
+}
+
+.response-input,
+.unresolved-input,
+.confidence-slider {
+  width: 100%;
+  background-color: rgba(255, 255, 255, 0.03);
+  border: 0.5px solid var(--border-subtle);
+  color: var(--text-primary);
+  padding: 0.75rem;
+  border-radius: 6px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.95rem;
+  transition: all 0.2s;
+}
+
+.response-input:focus,
+.unresolved-input:focus,
+.confidence-slider:focus {
+  outline: none;
+  border-color: rgba(255, 255, 255, 0.2);
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.response-input::placeholder,
+.unresolved-input::placeholder {
+  color: rgba(240, 239, 232, 0.4);
+}
+
+.response-input {
+  resize: vertical;
+  min-height: 150px;
+}
+
+.confidence-slider {
+  padding: 0.5rem 0;
+  cursor: pointer;
+}
+
+.slider-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.8rem;
+  color: rgba(240, 239, 232, 0.55);
+}
+
+.error-message {
+  background-color: rgba(239, 68, 68, 0.1);
+  border: 0.5px solid var(--color-danger);
+  color: var(--color-danger);
+  padding: 0.75rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+
+.btn {
+  background-color: transparent;
+  border: 1px solid var(--border-subtle);
+  color: var(--text-primary);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.95rem;
+  padding: 0.75rem 1.5rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn:hover:not(:disabled) {
+  background-color: rgba(255, 255, 255, 0.05);
+  border-color: rgba(255, 255, 255, 0.15);
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  background-color: var(--text-primary);
+  color: var(--bg-dark);
+  border-color: var(--text-primary);
+  font-weight: 600;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background-color: rgba(240, 239, 232, 0.9);
+}
+
+.btn-large {
+  width: 100%;
+  padding: 1rem;
+  font-size: 1rem;
+}
+
+.submitted-state {
+  background-color: var(--bg-card);
+  border: 0.5px solid var(--border-subtle);
+  border-radius: 10px;
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+.submitted-state h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: var(--color-success);
+}
+
+.submitted-state p {
+  font-size: 1rem;
+  color: rgba(240, 239, 232, 0.8);
+  margin-bottom: 0.75rem;
+  line-height: 1.5;
+}
+
+.submitted-state p.secondary {
+  color: rgba(240, 239, 232, 0.6);
+  font-size: 0.95rem;
+  margin-bottom: 1.5rem;
+}
+
+.submitted-state .btn {
+  margin-top: 1rem;
+}
+
+.error-container {
+  background-color: var(--bg-card);
+  border: 0.5px solid var(--border-subtle);
+  border-radius: 10px;
+  padding: 2rem;
+  text-align: center;
+}
+
+.error-container .error-message {
+  margin-bottom: 1.5rem;
+}
+
+.error-container .btn {
+  display: inline-block;
+}
+
+@media (max-width: 768px) {
+  .participant-form-box {
+    padding: 1.5rem;
+  }
+
+  .form-header h2 {
+    font-size: 1.3rem;
+  }
+
+  .response-input {
+    min-height: 120px;
+  }
+}
